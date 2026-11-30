@@ -5,7 +5,8 @@
         "GUID:5718fb738711cd34ea54e9553040911d",
         "GUID:bb181fafa659999449e5ae1cc590f407",
         "GUID:73dfdb5c996426d4fb80b979f581acdd",
-        "GUID:fc900867c0f47cd49b6e2ae4ef907300"
+        "GUID:fc900867c0f47cd49b6e2ae4ef907300",
+        "GUID:184316a0752f3c74fbd758a2fb0f0d46"
     ],
     "includePlatforms": [
         "Editor"
@@ -21,6 +22,11 @@
             "name": "nadena.dev.modular-avatar",
             "expression": "",
             "define": "MODULAR_AVATAR"
+        },
+        {
+            "name": "vrchat.blackstartx.gesture-manager",
+            "expression": "",
+            "define": "GESTURE_MANAGER"
         }
     ],
     "noEngineReferences": false
